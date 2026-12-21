@@ -1,5 +1,5 @@
 % day1_load.m - load one EDF recording and plot the first 5 s of channel 1
-% Run from the eeg-project folder (check with pwd).
+% Run from the repo top folder (check with pwd).
 
 info = edfinfo('data/S001R01.edf');       % file metadata (channels, units, duration)
 data = edfread('data/S001R01.edf');       % timetable: one column per channel

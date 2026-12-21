@@ -9,6 +9,9 @@ The `.edf` files are not included in this repo; download them from PhysioNet int
 
 ## Progress
 - [x] Day 1: load an EDF file and plot raw voltage for one channel
+
+![Raw EEG, channel Fc5, first 5 s of S001R01](figures/day1_raw_ch1.png)
+
 - [ ] Band-pass filter (1-40 Hz)
 - [ ] Power spectrum (eyes open vs closed) on O1, Oz, O2
 - [ ] Alpha band power comparison across subjects
@@ -26,3 +29,6 @@ figures/   saved plots
 
 ## Notes and limitations
 - The reference electrode is not stated on the dataset page; to be checked in the BCI2000 paper (Schalk et al., 2004) before any re-referencing.
+- Only one subject analysed so far (S001); results may not generalise.
+- Recordings are 1 minute each, so spectral estimates are fairly noisy.
+- No artifact removal yet (e.g. eye blinks, muscle activity).
