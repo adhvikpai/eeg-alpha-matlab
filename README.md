@@ -12,7 +12,7 @@ The `.edf` files are not included in this repo; download them from PhysioNet int
 
 ![Raw EEG, channel Fc5, first 5 s of S001R01](figures/day1_raw_ch1.png)
 
-- [ ] Band-pass filter (1-40 Hz)
+- [x] Band-pass filter (1-40 Hz)
 - [ ] Power spectrum (eyes open vs closed) on O1, Oz, O2
 - [ ] Alpha band power comparison across subjects
 - [ ] Motor imagery: mu rhythm desynchronisation
