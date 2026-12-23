@@ -12,11 +12,11 @@ The `.edf` files are not included in this repo; download them from PhysioNet int
 
 ![Raw EEG, channel Fc5, first 5 s of S001R01](figures/day1_raw_ch1.png)
 
-- [x] Band-pass filter (1-40 Hz)
+- [x] Day 2: Band-pass filter (1-40 Hz)
 
 ![Raw vs band-pass filtered, Oz, eyes closed](figures/day2_raw_vs_filtered.png)
 
-- [x] Power spectrum (eyes open vs closed) on Oz (O1 and O2 still to do)
+- [x] Day 3: Power spectrum (eyes open vs closed) on Oz (O1 and O2 still to do). Clear surge in power in alpha region (10Hz) when eyes are closed
 
 ![Oz power spectrum, eyes open vs closed](figures/day3_spectrum_oz.png)
 
