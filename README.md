@@ -16,7 +16,10 @@ The `.edf` files are not included in this repo; download them from PhysioNet int
 
 ![Raw vs band-pass filtered, Oz, eyes closed](figures/day2_raw_vs_filtered.png)
 
-- [ ] Power spectrum (eyes open vs closed) on O1, Oz, O2
+- [x] Power spectrum (eyes open vs closed) on Oz (O1 and O2 still to do)
+
+![Oz power spectrum, eyes open vs closed](figures/day3_spectrum_oz.png)
+
 - [ ] Alpha band power comparison across subjects
 - [ ] Motor imagery: mu rhythm desynchronisation
 
